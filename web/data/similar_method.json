@@ -4,24 +4,24 @@
  "rule": "hybrid top3 >= tfidf top3 → hybrid, 아니면 tfidf",
  "rrf_k": 60,
  "pool": 20,
- "bills": 744,
- "evaluated": 725,
- "last_propose_date": "2026-12-11",
+ "bills": 748,
+ "evaluated": 729,
+ "last_propose_date": "2026-12-15",
  "model": "paraphrase-multilingual-MiniLM-L12-v2",
  "tfidf": {
-  "top3": 0.8897,
-  "top1": 0.731,
-  "top3_count": 645
+  "top3": 0.8875,
+  "top1": 0.727,
+  "top3_count": 647
  },
  "emb": {
-  "top3": 0.7048,
-  "top1": 0.5021,
-  "top3_count": 511
+  "top3": 0.7023,
+  "top1": 0.4993,
+  "top3_count": 512
  },
  "hybrid": {
-  "top3": 0.8428,
-  "top1": 0.6731,
-  "top3_count": 611
+  "top3": 0.8409,
+  "top1": 0.6694,
+  "top3_count": 613
  },
- "random_top3": 0.148
+ "random_top3": 0.1471
 }
